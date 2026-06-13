@@ -1,0 +1,8 @@
+{
+  "name": "Chatbot PPM Roudlotul Jannah",
+  "description": "Asisten virtual resmi Pondok Pesantren Mahasiswa Roudlotul Jannah Surakarta untuk membantu calon santri mengenai pendaftaran, kegiatan, dan fasilitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
